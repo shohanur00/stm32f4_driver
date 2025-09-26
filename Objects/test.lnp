@@ -1,0 +1,13 @@
+--cpu=Cortex-M4.fp.sp
+".\objects\main.o"
+".\objects\delay.o"
+".\objects\button.o"
+".\objects\sw_uart.o"
+".\objects\usart2.o"
+".\objects\gpio.o"
+".\objects\startup_stm32f401xe.o"
+".\objects\system_stm32f4xx.o"
+--strict --scatter ".\Objects\test.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\test.map" -o .\Objects\test.axf
